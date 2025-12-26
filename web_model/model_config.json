@@ -1,0 +1,48 @@
+{
+  "model_info": {
+    "name": "Batik Classification Model",
+    "version": "1.0",
+    "algorithm": "SVM with RBF Kernel",
+    "accuracy": 0.1951219512195122,
+    "num_classes": 20
+  },
+  "feature_info": {
+    "original_features": 119,
+    "pca_features": 52,
+    "feature_types": [
+      "texture",
+      "color",
+      "symmetry",
+      "shape"
+    ]
+  },
+  "class_info": {
+    "classes": [
+      "batik-bali",
+      "batik-betawi",
+      "batik-celup",
+      "batik-cendrawasih",
+      "batik-ceplok",
+      "batik-ciamis",
+      "batik-garutan",
+      "batik-gentongan",
+      "batik-kawung",
+      "batik-keraton",
+      "batik-lasem",
+      "batik-megamendung",
+      "batik-parang",
+      "batik-pekalongan",
+      "batik-priangan",
+      "batik-sekar",
+      "batik-sidoluhur",
+      "batik-sidomukti",
+      "batik-sogan",
+      "batik-tambal"
+    ],
+    "class_descriptions": {
+      "batik-parang": "Motif seperti ombak laut, diagonal",
+      "batik-kawung": "Motif bulat seperti buah aren",
+      "batik-megamendung": "Motif awan dengan warna cerah"
+    }
+  }
+}
